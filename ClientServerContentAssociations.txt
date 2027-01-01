@@ -1,0 +1,8 @@
+{
+    "1.67.19": {
+        "appVersions": [
+            "1.67.8"
+        ], 
+        "serverVersion": "20934eea5d7690e06b4b15ed4f30d913"
+    }
+}
